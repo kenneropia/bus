@@ -8,8 +8,8 @@
   },
   "scripts": {
     "setup": "yarn install",
-    "dev": "vite",
-    "build": "vite build"
+    "dev": "node init && vite",
+    "build": "node init && vite build"
   },
   "dependencies": {
     "@vitejs/plugin-react-swc": "^3.0.1",
